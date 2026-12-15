@@ -1,9 +1,9 @@
 from pathlib import Path
 
 LINE = (
-    "Sorry I'm late: I helped one kid cross the street, the crossing "
-    "guard handed me her orange vest, and the school laminated my "
-    "photo as an emergency adult."
+    "Sorry I'm late: I helped one kid cross, the crossing guard "
+    "handed me her vest, and the school now has my photo laminated "
+    "under EMERGENCY ADULT."
 )
 
 
